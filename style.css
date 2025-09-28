@@ -1,23 +1,121 @@
-/* BODY & NỀN */
-body {
-  background: linear-gradient(135deg, #00ffea, #00d4ff, #0055ff);
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-  margin: 0;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  color: white;
+.box {
+  display: flex;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+
+  width: 500px;
+  height: 50px;
+  line-height: 50px;
+  background-color: rgb(145, 249, 166);
+  border-radius: 10px;
+  border: 10px outset rgb(40, 190, 48);
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none; /* bỏ gạch chân mặc định của link */
+  color: black; /* màu chữ */
+  font-size: 20px;
 }
 
-/* TEXT CHÀO MỪNG */
+body {
+  background-image: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  background-size: cover; /* co ảnh phủ hết màn hình */
+  background-repeat: no-repeat; /* không lặp ảnh */
+  background-position: center; /* căn giữa ảnh */
+  margin: 0;
+}
+
+.text {
+  margin-top: 150px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.text2 {
+  margin-bottom: 100px;
+  font-size: 26px;
+  color: rgb(123, 184, 250);
+  text-align: center;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center; /*Căn giữa toàn bộ container*/
+  gap: 5px;
+}
+
+.muitentrai,
+.muitenphai {
+  width: 100px;
+  height: auto; /* chỉnh nhỏ mũi tên */
+}
+
+/* Hiệu ứng cho nút XEM CV */
+.box {
+  transition: all 0.3s ease; /* hiệu ứng mượt */
+}
+
+.box:hover {
+  background: linear-gradient(90deg, #00d4ff, #090979);
+  color: white;
+  transform: scale(1.05); /* phóng to nhẹ */
+  box-shadow: 0 0 15px #00d4ff, 0 0 30px #090979;
+  cursor: pointer;
+}
+
+.box:active {
+  transform: scale(0.95); /* thu nhỏ nhẹ khi bấm */
+}
+
+.box a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+
+  text-decoration: none;
+  color: inherit; /* ăn theo màu chữ box */
+}
+
 .text,
 .text2 {
-  margin-top: 80px;
+  margin-top: 100px;
+  font-size: 30px;
+  text-align: center;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff8c00, #ff2d95, #00cfff, #7fff00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 300% 300%;
+  animation: gradientText 5s ease infinite;
+}
+
+@keyframes gradientText {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.text h1,
+.text2 h1 {
   font-size: 50px;
-  font-weight: bolder;
+  font-weight: bold;
   text-align: center;
 
-  background: linear-gradient(90deg, #00ffea, #00d4ff, #0055ff);
+  /* Gradient màu */
+  background: linear-gradient(90deg, #ff8c00, #ff2d95, #00cfff, #7fff00);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 
@@ -25,14 +123,7 @@ body {
   animation: gradientFlow 6s ease infinite, bounce 2s ease-in-out infinite;
 }
 
-/* H1 */
-.text h1,
-.text2 h1 {
-  font-size: 60px;
-  text-align: center;
-}
-
-/* ANIMATION CHO CHỮ */
+/* Gradient chạy mượt */
 @keyframes gradientFlow {
   0% {
     background-position: 0% 50%;
@@ -45,6 +136,7 @@ body {
   }
 }
 
+/* Nhún nhảy nhẹ */
 @keyframes bounce {
   0%,
   100% {
@@ -53,71 +145,4 @@ body {
   50% {
     transform: translateY(-10px);
   }
-}
-
-/* KHỐI CHÍNH */
-.main-box {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 90%;
-  max-width: 1000px;
-  height: 400px;
-  margin: 50px auto;
-  background: linear-gradient(135deg, #00bfff, #00ffea);
-  border-radius: 20px;
-  text-align: center;
-  font-size: 22px;
-  font-weight: bold;
-  color: #000;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-  transition: transform 0.4s ease;
-}
-
-.main-box:hover {
-  transform: scale(1.05);
-  color: #0c29e7;
-}
-
-/* WRAPPER NÚT XEM CV */
-.wrapper {
-  display: flex;
-  justify-content: center;
-  margin-top: 50px;
-}
-
-/* BOX NÚT */
-.box {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  width: 220px;
-  height: 70px;
-  border-radius: 15px;
-  font-weight: bold;
-  font-size: 22px;
-  text-align: center;
-  text-decoration: none;
-  color: white;
-  background: linear-gradient(135deg, #00ffea, #0055ff);
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
-
-  transition: all 0.4s ease;
-}
-
-.box:hover {
-  transform: scale(1.1) translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
-  background: linear-gradient(135deg, #00ffea, #00bfff);
-}
-
-.box a {
-  color: inherit;
-  text-decoration: none;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
