@@ -1,0 +1,287 @@
+.text {
+  text-align: center;
+  font-size: 50px;
+  color: aliceblue;
+}
+.gtcn {
+  margin-left: 70px;
+  font-size: 50px;
+}
+.list div {
+  margin-bottom: 40px; /* tạo khoảng cách giữa các dòng */
+  color: aliceblue;
+}
+.box {
+  display: inline-block; /*để nó nằm cùng 1 dòng*/
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  margin-left: 170px;
+  width: 650px;
+  height: 20px;
+  background-color: rgb(139, 139, 237);
+  padding: 15px 15px 40px 15px;
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  border: 5px inset rgb(68, 153, 18);
+  border-radius: 10px;
+  color: black;
+}
+.box2 {
+  display: inline-block;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  margin-left: 135px;
+  width: 650px;
+  height: 20px;
+  background-color: rgb(139, 139, 237);
+  padding: 15px 15px 40px 15px;
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  border: 5px inset rgb(68, 153, 18);
+  border-radius: 10px;
+  color: black;
+}
+.box3 {
+  display: inline-block;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  margin-left: 40px;
+  width: 650px;
+  height: 20px;
+  background-color: rgb(139, 139, 237);
+  padding: 15px 15px 40px 15px;
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  border: 5px inset rgb(68, 153, 18);
+  border-radius: 10px;
+  color: black;
+}
+.box4 {
+  display: inline-block;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  margin-left: 180px;
+  width: 650px;
+  height: 20px;
+  background-color: rgb(139, 139, 237);
+  padding: 15px 15px 40px 15px;
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  border: 5px inset rgb(68, 153, 18);
+  border-radius: 10px;
+  color: black;
+}
+.box5 {
+  display: inline-block;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  margin-left: 100px;
+  width: 650px;
+  height: 20px;
+  background-color: rgb(139, 139, 237);
+  padding: 15px 15px 40px 15px;
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  border: 5px inset rgb(68, 153, 18);
+  border-radius: 10px;
+  color: black;
+}
+.box6 {
+  display: inline-block;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  margin-left: 270px;
+  width: 650px;
+  height: 20px;
+  background-color: rgb(139, 139, 237);
+  padding: 15px 15px 40px 15px;
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  border: 5px inset rgb(68, 153, 18);
+  border-radius: 10px;
+  color: black;
+}
+.box7 {
+  display: inline-block;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  margin-left: 233px;
+  width: 750px;
+  height: 20px;
+  background-color: rgb(139, 139, 237);
+  padding: 15px 15px 40px 15px;
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  border: 5px inset rgb(68, 153, 18);
+  border-radius: 10px;
+  color: black;
+}
+.box8 {
+  display: inline-block;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  margin-left: 75px;
+  text-decoration: none; /* bỏ gạch chân mặc định của link */
+  color: black;
+  width: 750px;
+  height: 20px;
+  background-color: rgb(139, 139, 237);
+  padding: 15px 15px 40px 15px;
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+  border: 5px inset rgb(139, 235, 171);
+  border-radius: 10px;
+}
+body {
+  background-image: url(./IMG2/OIP.jpg);
+  background-size: cover; /* co ảnh phủ hết màn hình */
+  background-repeat: no-repeat; /* không lặp ảnh */
+  background-position: center; /* căn giữa ảnh */
+  margin: 0;
+  background-attachment: fixed; /* ảnh nền cố định khi cuộn */
+}
+.tt {
+  display: flex;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  width: 200px;
+  height: 50px;
+  background-color: rgb(29, 210, 183);
+  text-align: center;
+  border: 10px outset rgb(33, 142, 210);
+  border-radius: 10px;
+  font-weight: bold;
+  position: absolute;
+  bottom: 100px;
+  top: 1250px;
+  right: 400px;
+}
+.ql {
+  display: flex;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+  width: 200px;
+  height: 50px;
+  background-color: rgb(29, 210, 183);
+  text-align: center;
+  border: 10px outset rgb(33, 142, 210);
+  border-radius: 10px;
+  font-weight: bold;
+  position: absolute;
+  top: 1250px;
+  left: 400px;
+}
+
+.tt,
+.ql {
+  transition: all 0.3s ease; /* tạo hiệu ứng mượt */
+}
+
+.tt:hover,
+.ql:hover {
+  background-color: #1a73e8; /* đổi màu nền */
+  color: white; /* đổi màu chữ */
+  transform: scale(1.1); /* phóng to nhẹ */
+  cursor: pointer; /* đổi con trỏ thành bàn tay */
+}
+
+.text h1 {
+  font-size: 80px;
+  font-weight: bold;
+  text-align: center;
+  background: linear-gradient(90deg, #ff512f, #dd2476, #24c6dc, #fdbb2d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 300% 300%;
+  animation: gradientTitle 6s ease infinite;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+}
+
+@keyframes gradientTitle {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.list .box,
+.list .box2,
+.list .box3,
+.list .box4,
+.list .box5,
+.list .box6,
+.list .box7,
+.list .box8 {
+  transition: all 0.3s ease;
+}
+
+.list .box:hover,
+.list .box2:hover,
+.list .box3:hover,
+.list .box4:hover,
+.list .box5:hover,
+.list .box6:hover,
+.list .box7:hover,
+.list .box8:hover {
+  background: linear-gradient(90deg, #00d4ff, #7fff00);
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00d4ff, 0 0 25px #7fff00;
+}
+
+@keyframes zoomIn {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.list .box,
+.list .box2,
+.list .box3,
+.list .box4,
+.list .box5,
+.list .box6,
+.list .box7,
+.list .box8 {
+  animation: zoomIn 1s ease-out forwards;
+}
+
+.text h1 {
+  font-size: 80px;
+  font-weight: bold;
+  text-align: center;
+  background: linear-gradient(90deg, #ff512f, #dd2476, #24c6dc, #fdbb2d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 300% 300%;
+  animation: gradientTitle 6s ease infinite, bounce 2s ease-in-out infinite;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}

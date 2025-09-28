@@ -1,0 +1,123 @@
+/* BODY & NỀN */
+body {
+  background: linear-gradient(135deg, #00ffea, #00d4ff, #0055ff);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+/* TEXT CHÀO MỪNG */
+.text,
+.text2 {
+  margin-top: 80px;
+  font-size: 50px;
+  font-weight: bolder;
+  text-align: center;
+
+  background: linear-gradient(90deg, #00ffea, #00d4ff, #0055ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-size: 300% 300%;
+  animation: gradientFlow 6s ease infinite, bounce 2s ease-in-out infinite;
+}
+
+/* H1 */
+.text h1,
+.text2 h1 {
+  font-size: 60px;
+  text-align: center;
+}
+
+/* ANIMATION CHO CHỮ */
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* KHỐI CHÍNH */
+.main-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  max-width: 1000px;
+  height: 400px;
+  margin: 50px auto;
+  background: linear-gradient(135deg, #00bfff, #00ffea);
+  border-radius: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.4s ease;
+}
+
+.main-box:hover {
+  transform: scale(1.05);
+  color: #0c29e7;
+}
+
+/* WRAPPER NÚT XEM CV */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+/* BOX NÚT */
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 220px;
+  height: 70px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 22px;
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(135deg, #00ffea, #0055ff);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+
+  transition: all 0.4s ease;
+}
+
+.box:hover {
+  transform: scale(1.1) translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  background: linear-gradient(135deg, #00ffea, #00bfff);
+}
+
+.box a {
+  color: inherit;
+  text-decoration: none;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

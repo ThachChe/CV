@@ -1,0 +1,121 @@
+.text {
+  font-size: 100px;
+  font-weight: bolder;
+  color: rgb(235, 243, 132);
+
+  position: absolute;
+  left: 550px;
+  top: 25px;
+}
+
+@keyframes waveText {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(1deg);
+  }
+  75% {
+    transform: rotate(-1deg);
+  }
+}
+.text {
+  animation: gradientTitle 6s ease infinite, waveText 3s ease-in-out infinite;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 1000px;
+  height: 300px;
+  background-color: rgb(113, 154, 193);
+  text-align: center;
+  font-weight: bolder;
+  font-size: 40px;
+
+  border: 15px inset rgb(187, 210, 225);
+
+  position: absolute;
+  top: 170px;
+  right: 350px;
+  left: 250px;
+
+  opacity: 0;
+  animation: fadeIn 3s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  background-repeat: no-repeat; /* không lặp ảnh */
+  background-image: url(./IMG2/OIP.jpg);
+  background-size: cover; /* co ảnh phủ hết màn hình */
+  background-position: center; /* căn giữa ảnh */
+  margin: 0;
+  background-attachment: fixed; /* ảnh nền cố định khi cuộn */
+  color: antiquewhite;
+}
+
+.tt {
+  display: flex;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+
+  width: 200px;
+  height: 50px;
+  background-color: rgb(29, 210, 183);
+  text-align: center;
+
+  border: 10px outset rgb(33, 142, 210);
+  border-radius: 10px;
+  font-weight: bold;
+
+  position: absolute;
+  bottom: 100px;
+  top: 560px;
+  right: 400px;
+}
+
+.ql {
+  display: flex;
+  justify-content: center; /* căn chữ giữa ngang */
+  align-items: center; /* căn chữ giữa dọc */
+
+  width: 200px;
+  height: 50px;
+  background-color: rgb(29, 210, 183);
+  text-align: center;
+
+  border: 10px outset rgb(33, 142, 210);
+  border-radius: 10px;
+  font-weight: bold;
+
+  position: absolute;
+  top: 560px;
+  left: 400px;
+}
+
+.tt,
+.ql {
+  transition: all 0.3s ease; /* tạo hiệu ứng mượt */
+}
+
+.tt:hover,
+.ql:hover {
+  background-color: #1a73e8; /* đổi màu nền */
+  color: white; /* đổi màu chữ */
+  transform: scale(1.1); /* phóng to nhẹ */
+  cursor: pointer; /* đổi con trỏ thành bàn tay */
+}
