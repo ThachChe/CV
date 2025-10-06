@@ -285,3 +285,14 @@ body {
     transform: translateY(-15px);
   }
 }
+
+.avatar {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 180px; /* chỉnh kích thước nhỏ gọn */
+  height: auto;
+  border-radius: 15px; /* bo góc cho đẹp */
+  border: 5px solid white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}

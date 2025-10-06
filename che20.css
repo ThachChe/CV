@@ -1,0 +1,178 @@
+/* ===== Text chính ===== */
+.text {
+  text-align: center;
+  font-size: clamp(30px, 4vw, 40px); /* responsive */
+  color: rgb(245, 183, 156);
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff6a00, #ee0979, #9d50bb, #00c9ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 300% 300%;
+  animation: gradientTitle 6s ease infinite, pulseText 4s infinite ease-in-out;
+  text-shadow: 0 0 15px rgba(255, 100, 200, 0.6);
+}
+
+/* ===== Animation ===== */
+@keyframes pulseText {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes pulseBox {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 10px hsl(142, 86%, 80%), 0 0 20px #eda1cd;
+  }
+  to {
+    box-shadow: 0 0 30px #a3f2ce, 0 0 50px #eaf5a6;
+  }
+}
+
+/* ===== Body nền ===== */
+body {
+  background-image: linear-gradient(0.25turn, #3f87a6, #ebf8e1, #f69d3c);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin: 0;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  gap: 50px; /* khoảng cách giữa box và nút */
+}
+
+/* ===== Box chính ===== */
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 1200px;
+  max-width: 90%; /* responsive */
+  height: 600px;
+
+  font-weight: bolder;
+  font-size: clamp(24px, 4vw, 40px); /* responsive font */
+  text-align: center;
+  color: #ebf8e1;
+
+  background: linear-gradient(270deg, #cdf181, #fa9c65, #e37c83, #87dbfa);
+  background-size: 400% 400%;
+  border-radius: 15px;
+  border: 15px inset rgb(187, 210, 225);
+
+  /* Hiệu ứng kết hợp fade + zoom + gradient chạy + glow + pulse */
+  opacity: 0;
+  transform: scale(0.8);
+  animation: fadeZoomIn 2s ease forwards, gradientBG 6s ease infinite 2s,
+    pulseBox 4s infinite ease-in-out 2s, glow 2s infinite alternate 2s;
+}
+
+/* Căn số trong <ol> và <li> */
+.box ol {
+  list-style-position: inside; /* đưa số vào trong khung box */
+  padding-left: 0; /* bỏ thụt lề mặc định */
+  text-align: left; /* nội dung vẫn căn trái cho dễ đọc */
+  font-size: clamp(24px, 4vw, 40px); /* chỉnh size chữ cho cân đối */
+  line-height: 1.8; /* giãn dòng */
+}
+
+/* Hiệu ứng fade + zoom khi xuất hiện */
+@keyframes fadeZoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ===== Nút (tt & ql) ===== */
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 80px; /* khoảng cách giữa hai nút */
+  flex-wrap: wrap; /* responsive màn hình nhỏ */
+}
+
+.tt,
+.ql {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 200px;
+  max-width: 40vw; /* responsive */
+  height: 50px;
+
+  background-color: rgb(29, 210, 183);
+  text-align: center;
+
+  border: 10px outset rgb(33, 142, 210);
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: clamp(16px, 2vw, 20px);
+
+  transition: all 0.3s ease;
+}
+
+.tt:hover,
+.ql:hover {
+  background-color: #1a73e8;
+  color: white;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.tt {
+  position: absolute;
+  top: 950px; /* giữ nguyên như cũ */
+  right: 400px; /* giữ vị trí bên phải */
+  font-size: clamp(16px, 1.5vw, 20px); /* responsive font */
+}
+
+.ql {
+  position: absolute;
+  top: 950px; /* giữ nguyên như cũ */
+  left: 400px; /* giữ vị trí bên trái */
+  font-size: clamp(16px, 1.5vw, 20px); /* responsive font */
+}
+
+.text2 {
+  color: #eaf5a6;
+}

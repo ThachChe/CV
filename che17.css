@@ -1,0 +1,111 @@
+/* Body giữ nguyên background */
+body {
+  margin: 0;
+  background: linear-gradient(#2a7b9b, #57c785 50%, #eddd53 100%) no-repeat
+    center center fixed;
+  background-size: cover;
+  color: antiquewhite;
+  height: 100vh; /* chiếm toàn màn hình */
+  position: relative; /* để absolute bên trong dùng transform */
+}
+
+/* Text chính căn giữa ngang phần tiêu đề */
+.text {
+  font-size: 5vw; /* responsive */
+  color: rgb(235, 243, 132);
+  font-weight: bolder;
+  text-align: center;
+  margin: 0;
+
+  /* Căn giữa ngang, giữ khoảng cách top */
+  position: absolute;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  animation: gradientTitle 6s ease infinite, waveText 3s ease-in-out infinite;
+}
+
+/* Hiệu ứng lắc chữ */
+@keyframes waveText {
+  0%,
+  100% {
+    transform: translateX(-50%) rotate(0deg);
+  }
+  25% {
+    transform: translateX(-50%) rotate(1deg);
+  }
+  75% {
+    transform: translateX(-50%) rotate(-1deg);
+  }
+}
+
+/* Box căn giữa màn hình */
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1000px;
+  max-width: 90vw; /* responsive, không vượt quá màn hình */
+  height: 400px;
+  max-height: 50vh;
+  background-color: rgb(113, 154, 193);
+  text-align: center;
+  font-weight: bolder;
+  font-size: 50px;
+  border: 15px inset rgb(187, 210, 225);
+  opacity: 0;
+  animation: fadeIn 3s ease forwards;
+
+  /* Căn giữa màn hình */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Fade-in box */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -40%) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) translateY(0);
+  }
+}
+
+/* Buttons đối xứng dưới box */
+.tt,
+.ql {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 50px;
+  background-color: rgb(29, 210, 183);
+  text-align: center;
+  border: 10px outset rgb(33, 142, 210);
+  border-radius: 10px;
+  font-weight: bold;
+  position: absolute;
+  top: calc(50% + 250px); /* cách box một khoảng cố định */
+  transition: all 0.3s ease;
+}
+
+/* Đặt vị trí trái phải cho từng nút */
+.tt {
+  right: 25%;
+}
+.ql {
+  left: 25%;
+}
+
+.tt:hover,
+.ql:hover {
+  background-color: #1a73e8;
+  color: white;
+  transform: scale(1.1);
+  cursor: pointer;
+}
