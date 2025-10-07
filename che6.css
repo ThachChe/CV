@@ -54,7 +54,7 @@ body {
   font-weight: bolder;
   font-size: 50px;
   border: 15px inset rgb(187, 210, 225);
-  opacity: 0;
+
   animation: fadeIn 3s ease forwards;
 
   /* Căn giữa màn hình */
